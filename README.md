@@ -83,7 +83,7 @@ DATA.md           data sources and their licences
 
 ## When and how it was made
 
-The code, the data tables and the site were created on 29–30 December 2026. The work was kept in an ordinary folder, not in git, so the history here starts with one import commit.
+The code, the data tables and the site were created on 29–30 December 2026; the texts of the site were edited on 31 December. The work was kept in an ordinary folder, not in git, so the history here starts with one import commit.
 
 AqQar was made with the help of the AI assistant Claude. It took part in the literature search, the code, the calculations and the texts. The data and the code are open, so every number can be recalculated.
 
